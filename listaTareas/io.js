@@ -22,4 +22,5 @@ function preguntar(pregunta)
     });
 }
 const cerrar = () => rl.close();
+
 module.exports = {preguntar, cerrar};
